@@ -5,7 +5,7 @@ const projectsData = [
     title: "YouTube Ad Recommendation System",
     description:
       "Developed and deployed a machine learning-based recommendation system for delivering relevant YouTube advertisements.",
-    image: "/lunar-lander-ai.png",
+    image: "/youtube-ad-recommendation-system.png",
     live: "https://youtube-ad-recommendation-system.streamlit.app/",
     source: "https://github.com/Sapphire14S/YouTube-Ad-Recommendation-System",
   },
